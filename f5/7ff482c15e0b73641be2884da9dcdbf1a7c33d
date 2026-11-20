@@ -1,0 +1,27 @@
+cmd/aws-vpc-cni/main.go
+  s_9faacdaeb293ab::t_190ac6ca196092 95,149-150,271,280
+cmd/aws-vpc-cni/main_test.go
+  s_9faacdaeb293ab::t_4ee4dabba81eb2 103-134
+cmd/routed-eni-cni-plugin/cni.go
+  s_9faacdaeb293ab::t_3ad28060329fa0 52,76-78,398-403,420-424,462-466,523-532,538,544-546
+cmd/routed-eni-cni-plugin/cni_test.go
+  s_9faacdaeb293ab::t_993e1680d6301d 17,22,24,68-69,94-142,513-555,576,584,595,604,607,633,641,653,662,668,694,702,714,723,745,768-859
+misc/10-aws.conflist
+  s_9faacdaeb293ab::t_5be8cfd3a1732b 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f57ff482c15e0b73641be2884da9dcdbf1a7c33d",
+  "prompts": {},
+  "sessions": {
+    "s_9faacdaeb293ab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fb4444e8-880e-409d-b34e-c15fed860c33",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "David Newlin <david.newlin@klaviyo.com>"
+    }
+  }
+}
